@@ -1,0 +1,37 @@
+/* ===== Navbar Component Styles ===== */
+
+.navbar {
+    display: flex; /* Aligns items horizontally */
+    justify-content: space-between; /* Pushes logo to the left and menu to the right */
+    align-items: center; /* Vertically centers everything */
+    padding: 1rem 5%; /* Adds padding on top/bottom and left/right */
+    background-color: #1a1a1a; /* A slightly lighter dark color for the navbar */
+    border-bottom: 1px solid #333333; /* A subtle line to separate it from content */
+    position: sticky; /* Makes the navbar stick to the top when you scroll */
+    top: 0;
+    z-index: 1000; /* Ensures it stays on top of other content */
+  }
+  
+  .nav-logo {
+    font-size: 1.5rem;
+    font-weight: 700; /* Makes the font bold */
+    color: #00aaff; /* A nice highlight color */
+  }
+  
+  .nav-menu {
+    list-style: none; /* Removes the bullet points */
+    display: flex; /* Aligns the menu items horizontally */
+  }
+  
+  .nav-menu li {
+    margin-left: 2rem; /* Adds space between the menu items */
+  }
+  
+  .nav-menu a {
+    font-weight: 400;
+    transition: color 0.3s ease; /* Smooth color change on hover */
+  }
+  
+  .nav-menu a:hover {
+    color: #00aaff; /* Highlight color on hover */
+  }
